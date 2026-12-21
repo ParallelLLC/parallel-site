@@ -143,6 +143,11 @@
   .product-intro{padding:40px 36px 44px;border-right:1px solid var(--line-soft)}
   .product-name{font-family:var(--fd);font-weight:600;font-size:clamp(2.2rem,4vw,3.2rem);letter-spacing:-.03em;line-height:1.02;margin:0 0 10px}
   .product-tagline{font-family:var(--fd);font-weight:500;font-size:1.22rem;color:var(--ink-2);letter-spacing:-.01em;line-height:1.35;margin-bottom:22px}
+  .product-award{display:flex;align-items:center;gap:24px;padding:22px 0;margin-bottom:22px;border-top:1px solid var(--line-mid);border-bottom:1px solid var(--line-mid)}
+  .product-award img{flex:0 0 132px;width:132px;height:132px;display:block}
+  .product-award-text{font-size:.9rem;color:var(--ink-2);line-height:1.55}
+  .product-award-text strong{display:block;color:var(--ink);font-weight:600;font-size:1rem;line-height:1.35;margin-bottom:8px;transition:color .2s}
+  .product-award:hover strong,.product-award:focus-visible strong{color:var(--signal-bright)}
   .product-audience{font-size:.98rem;color:var(--ink-soft);line-height:1.58;margin-bottom:18px}
   .product-intro p{font-size:.96rem;color:var(--ink-soft);line-height:1.58;margin-bottom:16px}
   .product-intro p:last-child{margin-bottom:0}
@@ -304,4 +309,6 @@
     .foot{flex-direction:column;align-items:flex-start}
     .product-intro,.product-caps,.product-standards{padding:28px 24px 32px}
     .product-foot{padding:24px}
+    .product-award{flex-direction:column;align-items:flex-start;gap:18px}
+    .product-award img{flex-basis:auto}
   }
