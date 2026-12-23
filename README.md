@@ -7,6 +7,7 @@ Marketing site for Parallel LLC. Static, no build step, no framework. Just HTML,
 ```
 parallel-site/
 ├── index.html          # the page
+├── press/              # one HTML file per press release, linked from #press in index.html
 ├── assets/
 │   ├── styles.css      # all styling
 │   └── main.js         # nav, scroll reveals, contact form

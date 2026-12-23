@@ -13,8 +13,10 @@ const CONTACT_EMAIL = "info@parallelllc.com"; // change to your real inbox
   }, {threshold:.1, rootMargin:'0px 0px -8% 0px'});
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-  document.getElementById('emailLink').href = "mailto:" + CONTACT_EMAIL;
-  document.getElementById('contactForm').addEventListener('submit', (ev) => {
+  // The contact block exists only on the home page.
+  const emailLink = document.getElementById('emailLink');
+  if (emailLink) emailLink.href = "mailto:" + CONTACT_EMAIL;
+  document.getElementById('contactForm')?.addEventListener('submit', (ev) => {
     ev.preventDefault();
     const f = ev.target;
     const subject = encodeURIComponent("Inquiry from " + (f.org.value || f.name.value || "Parallel site"));
