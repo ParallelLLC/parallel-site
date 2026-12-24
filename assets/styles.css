@@ -91,6 +91,8 @@
   .hero h1 em{font-style:italic;font-weight:500;color:var(--signal);text-shadow:0 0 30px var(--signal-glow)}
   .hero-sub{font-size:1.08rem;color:var(--ink-soft);line-height:1.55;max-width:520px;margin-top:22px}
   .hero-sub + .hero-sub{margin-top:10px}
+  .hero-sub a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--signal);text-underline-offset:3px}
+  .hero-sub a:hover{color:var(--signal-bright)}
   .hero-right{padding-bottom:14px}
   .hero-right p{font-size:1.02rem;color:var(--ink-soft);line-height:1.58}
   .hero-right p + p{margin-top:16px}
